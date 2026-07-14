@@ -1,0 +1,34 @@
+# Dependency directories
+node_modules/
+
+# Environment configurations and keys
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Vercel and build outputs
+.vercel/
+dist/
+build/
+out/
+.next/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Local database backups (RAG memory and profile progression cache)
+*profiles_backup.json
+*memories_backup.json
+backend/data/
+db/
+data/

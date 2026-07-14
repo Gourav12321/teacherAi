@@ -1,0 +1,28 @@
+# Task Checklist
+
+- [x] **Phase 1: Basic Tutor Chat & RAG**
+  - [x] Create backend APIs and services
+  - [x] Integrate local fallback for databases
+  - [x] Scaffold and assemble frontend UI
+- [x] **Phase 2: Dynamic Course Syllabus & Roadmap Tree**
+  - [x] Extend LearningProfile.js schema
+  - [x] Implement courseService.js dynamic roadmaps
+  - [x] Integrate active chapter system prompts
+  - [x] Support course and chapter routing
+- [x] **Phase 3: Responsive Multi-View, Landing Page & SEO/LLM Optimization**
+  - [x] Implement SEO, meta tags, and JSON-LD schema in `index.html`
+  - [x] Design and code `LandingPage.jsx`
+  - [x] Design and code `CoursesExplorer.jsx`
+  - [x] Design and code `AboutPage.jsx`
+  - [x] Write responsive CSS styling rules in `index.css`
+  - [x] Coordinate view switching, menu toggle, and state in `App.jsx`
+  - [x] Verify responsiveness and routes
+- [x] **Phase 4: Structured Teaching Flow & Offline / Fallback Persistence**
+  - [x] 7-phase system prompt state machine (intro, teaching, verifying, evaluating, assessing, grading, completed)
+  - [x] Add dynamic topic selection & teaching activation
+  - [x] Comprehension quick replies (✅, 🤔, 💻, ❓)
+  - [x] Database local file persistence backup (`profiles_backup.json`)
+  - [x] Vector local file persistence backup (`memories_backup.json` with Cosine Similarity)
+  - [x] Auto-growing textareas for multi-line support (Enter to send, Shift+Enter for new line)
+  - [x] Responsive viewports fixes (width wrapping, scroll boxes, hamburger drawer)
+  - [x] Universal Course Generator Fallback (Smart templates for SQL/DBs, Coding languages, DevOps/Tools, HTML/CSS, Backend frameworks)
